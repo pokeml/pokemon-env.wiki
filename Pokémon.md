@@ -1,6 +1,6 @@
 If you're reading this, you probably know what Pokémon is, so there's most likely little value in explaining the game here. However, for this project, it is useful to think about Pokémon from a game theoretic point of view, so here is an attempt to categorize Pokémon from a game theory perspective.
 
-Pokémon, just like chess or Go, is a **two-player**, **zero-sum** game. This simply means that when one player wins, the other loses, and vice-versa. This means that it is always in your interest to achieve to best possible for yourself, or equivalently, the worst possible outcome for your opponent.
+Pokémon, just like chess or Go, is a **two-player**, **zero-sum** game. This simply means that when one player wins, the other loses, and vice-versa. This implies that you should always act to benefit yourself, or equivalently, strive towards the worst possible outcome for your opponent.
 
 However, unlike the aforementioned games, Pokémon has **imperfect information**. For instance, you don't know which moves your opponent's Pokémon have, what EV spread they were given, or what items they hold. In older generations, you couldn't even see your opponents whole team at the start of the battle. This poses a significant challenge, and creating a strong battle AI will likely involve some means of estimating what this hidden information may be.
 
