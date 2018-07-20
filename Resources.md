@@ -1,1 +1,1 @@
-* 
+Niklas's blog: https://niklasriewald.com/2018/06/23/the-math-behind-competitive-pokemon-part-1-bellman-equations/
